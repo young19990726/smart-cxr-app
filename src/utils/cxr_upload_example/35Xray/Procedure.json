@@ -1,0 +1,33 @@
+{
+  "resourceType": "Procedure",
+  "id": "IMG-Procedure3",
+  "meta": {
+    "profile": [
+      "https://twcore.mohw.gov.tw/ig/twcore/StructureDefinition/Procedure-twcore"
+    ]
+  },
+  "status": "preparation",
+  "category": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "252416005",
+        "display": "Diagnostic procedure"
+      }
+    ],
+    "text": "Diagnostic procedure"
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "42272-5",
+        "display": "XR Chest PA and Lateral"
+      }
+    ],
+    "text": "XR Chest PA and Lateral"
+  },
+  "subject": {
+    "reference": "Patient/IMG-Patient3"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "resourceType": "ImagingStudy",
+  "id": "IMG-Study9",
+  "meta": {
+    "profile": [
+      "https://twcore.mohw.gov.tw/ig/twcore/StructureDefinition/ImagingStudy-twcore"
+    ]
+  },
+  "identifier": [
+    {
+      "use": "official",
+      "type": {
+        "coding": [
+          {
+            "system": "urn:dicom:uid",
+            "code": "SIUID",
+            "display": "Study instancce UID"
+          }
+        ]
+      },
+      "system": "urn:dicom:uid",
+      "value": "9999.44731259509362282539030030126221152290"
+    },
+    {
+      "use": "official",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "ACSN",
+            "display": "Accession ID"
+          }
+        ]
+      },
+      "system": "https://www.tsgh.ndmctsgh.edu.tw/",
+      "value": "3269347709984107"
+    }
+  ],
+  "status": "available",
+  "subject": {
+    "reference": "Patient/IMG-Patient9"
+  },
+  "started": "2025-01-06",
+  "endpoint": [
+    {
+      "reference": "Endpoint/TSGHEndpoint"
+    }
+  ],
+  "numberOfSeries": 1,
+  "numberOfInstances": 1,
+  "procedureReference": {
+    "reference": "Procedure/IMG-Procedure9"
+  },
+  "procedureCode": [
+    {
+      "coding": [
+        {
+          "system": "https://twcore.mohw.gov.tw/ig/twcore/CodeSystem/icd-10-pcs-2023-tw",
+          "version": "icd-10-pcs-2023",
+          "code": "BW03ZZZ",
+          "display": "Plain Radiography of Chest"
+        }
+      ]
+    }
+  ],
+  "series": [
+    {
+      "uid": "9999.206377645671782120627669462576352936836",
+      "modality": {
+        "system": "http://dicom.nema.org/resources/ontology/DCM",
+        "code": "CR"
+      },
+      "description": "Chest",
+      "numberOfInstances": 1,
+      "bodySite": {
+        "system": "http://snomed.info/sct",
+        "code": "251007",
+        "display": "Pectoral region"
+      },
+      "instance": [
+        {
+          "uid": "9999.320029434923895719653511632125592765324",
+          "sopClass": {
+            "system": "https://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_B.5.html#table_B.5-1",
+            "code": "urn:oid:1.2.840.10008.5.1.4.1.1.1"
+          }
+        }
+      ]
+    }
+  ]
+}

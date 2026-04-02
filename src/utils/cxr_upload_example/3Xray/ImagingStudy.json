@@ -1,0 +1,114 @@
+{
+  "resourceType": "ImagingStudy",
+  "id": "IMG-Study6",
+  "meta": {
+    "profile": [
+      "https://twcore.mohw.gov.tw/ig/twcore/StructureDefinition/ImagingStudy-twcore"
+    ]
+  },
+  "identifier": [
+    {
+      "use": "official",
+      "type": {
+        "coding": [
+          {
+            "system": "urn:dicom:uid",
+            "code": "SIUID",
+            "display": "Study instancce UID"
+          }
+        ]
+      },
+      "system": "urn:dicom:uid",
+      "value": "9999.42475212710674455441309836236722501978"
+    },
+    {
+      "use": "official",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "ACSN",
+            "display": "Accession ID"
+          }
+        ]
+      },
+      "system": "https://www.tsgh.ndmctsgh.edu.tw/",
+      "value": "2045393017322277"
+    }
+  ],
+  "status": "available",
+  "subject": {
+    "reference": "Patient/IMG-Patient6"
+  },
+  "started": "2025-01-06",
+  "endpoint": [
+    {
+      "reference": "Endpoint/TSGHEndpoint"
+    }
+  ],
+  "numberOfSeries": 2,
+  "numberOfInstances": 2,
+  "procedureReference": {
+    "reference": "Procedure/IMG-Procedure6"
+  },
+  "procedureCode": [
+    {
+      "coding": [
+        {
+          "system": "https://twcore.mohw.gov.tw/ig/twcore/CodeSystem/icd-10-pcs-2023-tw",
+          "version": "icd-10-pcs-2023",
+          "code": "BW03ZZZ",
+          "display": "Plain Radiography of Chest"
+        }
+      ]
+    }
+  ],
+  "series": [
+    {
+      "uid": "9999.69059696107205262341432414324809331658",
+      "modality": {
+        "system": "http://dicom.nema.org/resources/ontology/DCM",
+        "code": "CR"
+      },
+      "description": "Chest",
+      "numberOfInstances": 1,
+      "bodySite": {
+        "system": "http://snomed.info/sct",
+        "code": "251007",
+        "display": "Pectoral region"
+      },
+      "instance": [
+        {
+          "uid": "9999.92504896939308683705226669183369684945",
+          "sopClass": {
+            "system": "https://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_B.5.html#table_B.5-1",
+            "code": "urn:oid:1.2.840.10008.5.1.4.1.1.1"
+          }
+        }
+      ]
+    },
+	{
+      "uid": "9999.95774233535577343944343331606679522246",
+      "modality": {
+        "system": "http://dicom.nema.org/resources/ontology/DCM",
+        "code": "CR"
+      },
+      "description": "Chest",
+      "numberOfInstances": 1,
+      "bodySite": {
+        "system": "http://snomed.info/sct",
+        "code": "251007",
+        "display": "Pectoral region"
+      },
+      "instance": [
+        {
+          "uid": "9999.92466176439303739489361658599067511",
+          "sopClass": {
+            "system": "https://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_B.5.html#table_B.5-1",
+            "code": "urn:oid:1.2.840.10008.5.1.4.1.1.1"
+          }
+        }
+      ]
+    }
+  ]
+}

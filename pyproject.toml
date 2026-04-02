@@ -1,0 +1,19 @@
+[project]
+name = "smart-app-refactor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dependency-injector>=4.49.0",
+    "fastapi>=0.135.2",
+    "fhirclient>=4.4.0",
+    "httpx>=0.28.1",
+    "numpy>=2.4.3",
+    "pandas>=3.0.1",
+    "pydantic-settings>=2.13.1",
+    "pyjwt>=2.12.1",
+    "scipy>=1.17.1",
+    "torch>=2.11.0",
+    "uvicorn>=0.42.0",
+]
